@@ -24,7 +24,7 @@ function actualizarReloj() {
     const ampm = esAM ? 'AM' : 'PM';
 
     // Obtener segundos
-    const segundos = ahora.toLocaleTimeString('es-AR', { second: '2-digit' });
+    const segundos = ahora.toLocaleTimeString('es-AR', { second: '2-digit' }).padStart(2, '0');
     // console.log('segundos:'+ segundos)
 
     // Mostrar en pantalla
